@@ -6,7 +6,9 @@
 
 ## 🚧 Currently Working On
 
-🔗 LLM Application Development – Learning and implementing LangChain, LangGraph, Retrieval-Augmented Generation (RAG), and Model Context Protocol (MCP) to build intelligent AI applications and agentic workflows.
+## 🔗 LLM Application Development
+
+Exploring and implementing **LangChain, LangGraph, Retrieval-Augmented Generation (RAG), and Model Context Protocol (MCP)** to build intelligent LLM-powered applications, AI agents, and advanced agentic workflows.
 
 ## ⚡ Tech Stack
 
