@@ -6,12 +6,7 @@
 
 ## 🚧 Currently Working On
 
-- 🤖 **AI-Powered Product Review Analysis** – Developing a sentiment analysis system to analyze customer reviews and identify positive, negative, and neutral opinions.
-
-- 🧠 **Transformer-Based Application** – Building an AI application using Transformer Architecture, implementing Self-Attention, Multi-Head Attention, Positional Encoding, and Encoder-Decoder concepts.
-
-- 📚 **Exploring AI & Deep Learning** – Learning and implementing CNNs, Transformers, PyTorch, TensorFlow, and advanced AI-based applications.
----
+🔗 LLM Application Development – Learning and implementing LangChain, LangGraph, Retrieval-Augmented Generation (RAG), and Model Context Protocol (MCP) to build intelligent AI applications and agentic workflows.
 
 ## ⚡ Tech Stack
 
